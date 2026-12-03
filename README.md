@@ -1,8 +1,8 @@
-# h.dev — Portfólio
+# h.dev — Consultoria em processos e tecnologia
 
 🔗 **No ar:** https://radooas.github.io/portfolio/
 
-Site de portfólio de **Helton Alves**, desenvolvedor web em Maceió/AL. Apresenta serviços (sites, sistemas de gestão, aplicativos, landing pages e manutenção) e projetos entregues.
+Site da **h.dev**, consultoria em processos e tecnologia de Maceió/AL fundada por Helton Alves. Apresenta as soluções (mapeamento e melhoria de processos, automação e sistemas, indicadores e gestão, segurança e LGPD), o método de trabalho e os cases.
 
 ## Estrutura
 

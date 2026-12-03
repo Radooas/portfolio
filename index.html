@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Helton Alves — Desenvolvedor Web em Maceió | Sites, sistemas e aplicativos</title>
-<meta name="description" content="Desenvolvedor web em Maceió/AL. Crio sites institucionais, landing pages, sistemas de gestão e aplicativos sob medida, com atenção à segurança.">
+<title>h.dev — Consultoria em processos e tecnologia | Maceió/AL</title>
+<meta name="description" content="A h.dev organiza sua empresa: mapeamento e melhoria de processos, automação e sistemas, indicadores de gestão e segurança/LGPD. Consultoria em Maceió/AL.">
 <meta name="theme-color" content="#0B0D10">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Helton Alves — Sites, sistemas e aplicativos">
-<meta property="og:description" content="Desenvolvedor web em Maceió/AL. Sites, sistemas de gestão e aplicativos sob medida para o seu negócio.">
+<meta property="og:title" content="h.dev — Sua empresa organizada">
+<meta property="og:description" content="Consultoria em processos e tecnologia: menos retrabalho, mais controle e informação para decidir.">
 <meta property="og:image" content="https://radooas.github.io/portfolio/assets/og-icone.png">
 <meta property="og:url" content="https://radooas.github.io/portfolio/">
 <link rel="canonical" href="https://radooas.github.io/portfolio/">
@@ -138,6 +138,31 @@ footer{border-top:1px solid var(--line)}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}*{transition:none!important}}
 
+/* sinais */
+.grid-pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.pain{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;font-size:16px;line-height:1.55;color:var(--text)}
+.pain svg{width:22px;height:22px;flex:none;margin-top:2px;color:var(--accent)}
+.pains-note{margin:32px 0 0;font-size:18px;color:var(--muted)}
+.pains-note strong{color:var(--text);font-weight:600}
+
+/* soluções */
+.grid-solutions{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.service ul{margin:16px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.service li{position:relative;padding-left:20px;font-size:14.5px;color:var(--text)}
+.service li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:2px;background:var(--accent)}
+
+/* cartão de diagnóstico do topo */
+.diag{flex:1 1 340px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.diag-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+.diag-head strong{font-family:var(--display);font-size:18px}
+.diag-head small{font-size:12.5px;color:var(--dim);white-space:nowrap}
+.flow{display:flex;flex-direction:column;gap:10px}
+.flow-row{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14.5px}
+.chip{flex:none;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(251,146,60,.14);color:#FDBA74}
+.chip.ok{background:rgba(200,241,105,.14);color:var(--accent)}
+.flow-arrow{text-align:center;color:var(--dim);font-size:13px;padding:4px 0}
+.flow-row.after{border-color:rgba(200,241,105,.45)}
+
 @media (max-width:860px){
   .nav-links{display:none}
   .brand-name{display:none}
@@ -147,6 +172,8 @@ footer{border-top:1px solid var(--line)}
   .code .i{padding-left:14px}
   .avatar{flex-basis:160px;height:160px;font-size:52px}
   .grid-projects{grid-template-columns:1fr}
+  .grid-pains{grid-template-columns:1fr}
+  .flow-row{font-size:14px}
 }
 </style>
 </head>
@@ -159,12 +186,12 @@ footer{border-top:1px solid var(--line)}
       <span class="brand-name">h<span class="accent">.dev</span></span>
     </a>
     <nav class="nav-links" aria-label="Principal">
-      <a href="#servicos">Serviços</a>
-      <a href="#projetos">Projetos</a>
-      <a href="#processo">Como trabalho</a>
+      <a href="#solucoes">Soluções</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#cases">Cases</a>
       <a href="#sobre">Sobre</a>
     </nav>
-    <a class="btn btn-primary" href="https://wa.me/5582988523159?text=Ol%C3%A1%20Helton%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a>
+    <a class="btn btn-primary" href="https://wa.me/5582988523159?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20h.dev%20e%20quero%20agendar%20um%20diagn%C3%B3stico%20da%20minha%20empresa." target="_blank" rel="noopener">Agendar diagnóstico</a>
   </div>
 </header>
 
@@ -172,100 +199,104 @@ footer{border-top:1px solid var(--line)}
 
   <div class="wrap hero">
     <div class="hero-text">
-      <p class="eyebrow">Desenvolvedor web · Maceió/AL</p>
-      <h1>Sites, sistemas e aplicativos sob medida para o seu negócio crescer.</h1>
-      <p class="hero-sub">Sou Helton Alves. Crio sites institucionais, landing pages, sistemas de gestão e aplicativos rápidos, seguros e fáceis de usar — do primeiro rascunho à manutenção depois do lançamento.</p>
+      <p class="eyebrow">Consultoria em processos · Maceió/AL</p>
+      <h1>Sua empresa organizada, sem depender de improviso.</h1>
+      <p class="hero-sub">A h.dev mapeia como sua empresa funciona hoje, elimina retrabalho e implanta as ferramentas certas — de planilhas e automações a sistemas sob medida — para você ter controle da operação e crescer com segurança.</p>
       <div class="hero-ctas">
-        <a class="btn btn-primary" href="https://wa.me/5582988523159?text=Ol%C3%A1%20Helton%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+        <a class="btn btn-primary" href="https://wa.me/5582988523159?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20h.dev%20e%20quero%20agendar%20um%20diagn%C3%B3stico%20da%20minha%20empresa." target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
-          Falar no WhatsApp
+          Agendar diagnóstico
         </a>
-        <a class="btn btn-ghost" href="#projetos">Ver projetos</a>
+        <a class="btn btn-ghost" href="#solucoes">Conhecer soluções</a>
       </div>
     </div>
-    <div class="code" aria-hidden="true">
-      <div class="dots"><span></span><span></span><span></span></div>
-      <div><span class="k">const</span> helton = {</div>
-      <div class="i">stack: [<span class="s">'JavaScript'</span>, <span class="s">'TypeScript'</span>, <span class="s">'Node'</span>, <span class="s">'React'</span>],</div>
-      <div class="i">foco: <span class="s">'sites, sistemas e apps'</span>,</div>
-      <div class="i">extra: <span class="s">'segurança da informação'</span>,</div>
-      <div class="i">base: <span class="s">'Maceió/AL'</span></div>
-      <div>};</div>
+    <div class="diag" aria-label="Exemplo de diagnóstico de um processo">
+      <div class="diag-head"><strong>Processo de pedidos</strong><small>Exemplo ilustrativo</small></div>
+      <div class="flow">
+        <div class="flow-row"><span>Pedido chega pelo WhatsApp</span><span class="chip">manual</span></div>
+        <div class="flow-row"><span>Anotado no caderno e na planilha</span><span class="chip">retrabalho</span></div>
+        <div class="flow-row"><span>Financeiro confere no fim do mês</span><span class="chip">atraso</span></div>
+        <div class="flow-arrow">↓ depois da h.dev</div>
+        <div class="flow-row after"><span>Pedido entra no sistema e o financeiro atualiza na hora</span><span class="chip ok">organizado</span></div>
+      </div>
     </div>
   </div>
 
-  <section id="servicos">
+  <section id="sinais">
     <div class="wrap pad">
-      <h2 class="title reveal">O que eu faço</h2>
-      <p class="lead reveal">Sites, sistemas e apps pensados para pequenas e médias empresas, profissionais liberais e órgãos públicos.</p>
-      <div class="grid-services">
-        <div class="service reveal"><div class="num">01</div><h3>Sites institucionais</h3><p>Presença profissional na internet, responsiva no celular e otimizada para aparecer no Google.</p></div>
-        <div class="service reveal"><div class="num">02</div><h3>Sistemas de gestão</h3><p>Painéis sob medida: financeiro, cadastros, agendamentos e relatórios com acesso por perfil.</p></div>
-        <div class="service reveal"><div class="num">03</div><h3>Aplicativos</h3><p>Apps para celular que seus clientes instalam e usam no dia a dia, integrados ao seu sistema.</p></div>
-        <div class="service reveal"><div class="num">04</div><h3>Landing pages</h3><p>Páginas focadas em conversão, com botão direto para o WhatsApp e formulário de contato.</p></div>
-        <div class="service reveal"><div class="num">05</div><h3>Manutenção e suporte</h3><p>Atualizações, hospedagem, backups e acompanhamento mensal com atenção à segurança.</p></div>
+      <h2 class="title reveal">Sua empresa passa por isso?</h2>
+      <p class="lead reveal">Esses são sinais de que os processos não acompanharam o crescimento do negócio.</p>
+      <div class="grid-pains">
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Informações espalhadas entre WhatsApp, cadernos e planilhas diferentes.</span></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>A mesma tarefa é feita duas ou três vezes por pessoas diferentes.</span></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tudo depende de uma pessoa: se ela falta, a operação trava.</span></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Não fica claro quanto entra, quanto sai e onde está o gargalo.</span></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Dados de clientes sem controle de quem acessa o quê.</span></div>
+        <div class="pain reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>A empresa cresceu, mas o jeito de trabalhar é o mesmo do começo.</span></div>
+      </div>
+      <p class="pains-note reveal">Se marcou pelo menos um, <strong>dá para organizar</strong> — e geralmente sem precisar de nada caro ou complicado.</p>
+    </div>
+  </section>
+
+  <section id="solucoes" class="alt">
+    <div class="wrap pad">
+      <h2 class="title reveal">Soluções</h2>
+      <p class="lead reveal">Começamos pelo processo e usamos tecnologia como meio, não como fim. Cada solução é do tamanho da sua empresa.</p>
+      <div class="grid-solutions">
+        <div class="service reveal">
+          <div class="num">01</div>
+          <h3>Mapeamento e melhoria de processos</h3>
+          <p>Entendemos como o trabalho acontece hoje, encontramos gargalos e retrabalho e redesenhamos os fluxos com etapas e responsáveis claros.</p>
+          <ul><li>Mapeamento do fluxo atual</li><li>Padronização com procedimentos e checklists</li><li>Definição de papéis e responsáveis</li></ul>
+        </div>
+        <div class="service reveal">
+          <div class="num">02</div>
+          <h3>Automação e sistemas</h3>
+          <p>Tiramos o trabalho manual do caminho com a ferramenta certa para cada caso — da planilha bem feita ao sistema sob medida.</p>
+          <ul><li>Automações e integrações</li><li>Sistemas de gestão com acesso por perfil</li><li>Aplicativos e sites quando fizerem sentido</li></ul>
+        </div>
+        <div class="service reveal">
+          <div class="num">03</div>
+          <h3>Indicadores e gestão</h3>
+          <p>Definimos os números que importam para o seu negócio e montamos painéis para você decidir com dados, não no achismo.</p>
+          <ul><li>Escolha de indicadores e metas</li><li>Painéis de acompanhamento</li><li>Rotina de análise de resultados</li></ul>
+        </div>
+        <div class="service reveal">
+          <div class="num">04</div>
+          <h3>Segurança e LGPD</h3>
+          <p>Organizamos quem acessa o quê, protegemos as informações da empresa e dos clientes e apoiamos a adequação à LGPD.</p>
+          <ul><li>Controle de acessos e permissões</li><li>Boas práticas de proteção de dados</li><li>Apoio na adequação à LGPD</li></ul>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="projetos" class="alt">
+  <section id="como-funciona">
     <div class="wrap pad">
-      <h2 class="title reveal">Projetos entregues</h2>
-      <p class="lead reveal">Sites, sistemas e aplicativos reais, no ar e em uso pelos clientes.</p>
-      <div class="grid-projects">
+      <h2 class="title reveal" style="margin-bottom:48px">Como funciona</h2>
+      <div class="grid-steps">
+        <div class="step reveal"><div class="n">01</div><h3>Diagnóstico</h3><p>Conversamos com você e com a equipe e mapeamos como o trabalho acontece hoje.</p></div>
+        <div class="step reveal"><div class="n">02</div><h3>Plano de ação</h3><p>Apresentamos o que mudar, em que ordem, com prazos e investimento claros.</p></div>
+        <div class="step reveal"><div class="n">03</div><h3>Implantação</h3><p>Colocamos as mudanças em prática: novos fluxos, ferramentas e treinamento da equipe.</p></div>
+        <div class="step reveal"><div class="n">04</div><h3>Acompanhamento</h3><p>Acompanhamos os resultados e ajustamos o que for preciso para a melhoria continuar.</p></div>
+      </div>
+    </div>
+  </section>
 
-        <article class="project reveal">
-          <div class="bar"><i></i><i></i><span>zero82.com.br</span></div>
-          <div class="shot"><img src="assets/projetos/zero82.jpg" alt="Página inicial do site da Zero82 Produções com banner de artistas" loading="lazy" width="800" height="506"></div>
-          <div class="project-body">
-            <span class="tag">Site institucional</span>
-            <h3>Zero82 Produções</h3>
-            <p>Site de uma produtora de música ao vivo para casamentos, eventos corporativos e festas — bandas, DJs e produções personalizadas.</p>
-            <a class="project-link" href="https://zero82.com.br/" target="_blank" rel="noopener">Visitar projeto →</a>
-          </div>
-        </article>
+  <section id="cases" class="alt">
+    <div class="wrap pad">
+      <h2 class="title reveal">Cases</h2>
+      <p class="lead reveal">Soluções no ar e em uso por empresas, profissionais e órgãos públicos.</p>
+      <div class="grid-projects">
 
         <article class="project reveal">
           <div class="bar"><i></i><i></i><span>financeiro.zero82.com.br</span></div>
           <div class="shot"><img src="assets/projetos/zero82-financeiro.jpg" alt="Tela de login do sistema financeiro da Zero82" loading="lazy" width="800" height="500"></div>
           <div class="project-body">
-            <span class="tag">Sistema financeiro</span>
+            <span class="tag">Gestão financeira · Sistema</span>
             <h3>Zero82 Financeiro</h3>
-            <p>Sistema de controle financeiro por evento e show, com contas a pagar e a receber. Contratado com manutenção mensal.</p>
-            <a class="project-link" href="https://financeiro.zero82.com.br/" target="_blank" rel="noopener">Visitar projeto →</a>
-          </div>
-        </article>
-
-        <article class="project reveal">
-          <div class="bar"><i></i><i></i><span>apelcont.com.br</span></div>
-          <div class="shot"><img src="assets/projetos/apelcont.jpg" alt="Página inicial do site da APELCONT com agenda tributária interativa" loading="lazy" width="800" height="506"></div>
-          <div class="project-body">
-            <span class="tag">Site institucional</span>
-            <h3>APELCONT Contabilidade</h3>
-            <p>Site de escritório contábil em Maceió com agenda tributária interativa, notícias, serviços, perguntas frequentes e contato via WhatsApp.</p>
-            <a class="project-link" href="https://www.apelcont.com.br/" target="_blank" rel="noopener">Visitar projeto →</a>
-          </div>
-        </article>
-
-        <article class="project reveal">
-          <div class="bar"><i></i><i></i><span>nutripro.bio</span></div>
-          <div class="shot"><img src="assets/projetos/nutripro-site.jpg" alt="Página de vendas do NutriPRO com o nutricionista Lucas Ferreira" loading="lazy" width="800" height="506"></div>
-          <div class="project-body">
-            <span class="tag">Landing page</span>
-            <h3>NutriPRO — Lucas Ferreira</h3>
-            <p>Página de vendas do serviço de consultoria do nutricionista esportivo Lucas Ferreira, com benefícios, apresentação do app, planos e perguntas frequentes.</p>
-            <a class="project-link" href="https://nutripro.bio/?v=2" target="_blank" rel="noopener">Visitar projeto →</a>
-          </div>
-        </article>
-
-        <article class="project reveal">
-          <div class="bar"><i></i><i></i><span>nutripro.bio/app</span></div>
-          <div class="shot phone"><img src="assets/projetos/nutripro-app.jpg" alt="Tela inicial do app NutriPRO mostrando o progresso do dia e a próxima refeição" loading="lazy" width="750" height="992"></div>
-          <div class="project-body">
-            <span class="tag">Aplicativo</span>
-            <h3>App NutriPRO</h3>
-            <p>App de acompanhamento de nutrição e treino: cardápio com substituições, treino do dia com vídeos, lembretes de água e refeições, evolução e chat com a equipe.</p>
-            <a class="project-link" href="https://nutripro.bio/app/" target="_blank" rel="noopener">Ver protótipo →</a>
+            <p>Sistema que centraliza o financeiro da produtora por evento e show: contas a pagar e a receber num só lugar, com acesso por usuário. Mantido com acompanhamento mensal.</p>
+            <a class="project-link" href="https://financeiro.zero82.com.br/" target="_blank" rel="noopener">Ver projeto →</a>
           </div>
         </article>
 
@@ -273,10 +304,10 @@ footer{border-top:1px solid var(--line)}
           <div class="bar"><i></i><i></i><span>ceam.semu.al.gov.br</span></div>
           <div class="shot"><img src="assets/projetos/rede-amparo.jpg" alt="Tela de acesso do sistema Rede Amparo" loading="lazy" width="800" height="500"></div>
           <div class="project-body">
-            <span class="tag">Sistema web · Setor público</span>
+            <span class="tag">Setor público · Atendimento</span>
             <h3>Rede Amparo — CEAM</h3>
-            <p>Sistema de prontuário do Centro Especializado de Atendimento à Mulher, da Secretaria da Mulher de Alagoas. Desenvolvimento, manutenção e suporte.</p>
-            <a class="project-link" href="https://ceam.semu.al.gov.br/" target="_blank" rel="noopener">Visitar projeto →</a>
+            <p>Sistema de prontuário que organiza o atendimento do Centro Especializado de Atendimento à Mulher, da Secretaria da Mulher de Alagoas, com acesso por perfil e cuidado com dados sensíveis.</p>
+            <a class="project-link" href="https://ceam.semu.al.gov.br/" target="_blank" rel="noopener">Ver projeto →</a>
           </div>
         </article>
 
@@ -284,10 +315,54 @@ footer{border-top:1px solid var(--line)}
           <div class="bar"><i></i><i></i><span>gestao.semu.al.gov.br</span></div>
           <div class="shot"><img src="assets/projetos/gestao-semu.jpg" alt="Tela de login da Plataforma de Gestão e Monitoramento da SEMU" loading="lazy" width="800" height="500"></div>
           <div class="project-body">
-            <span class="tag">Sistema web · Setor público</span>
+            <span class="tag">Setor público · Indicadores</span>
             <h3>SEMU — Gestão e Monitoramento</h3>
-            <p>Plataforma para acompanhar indicadores, governança e monitoramento estratégico da Secretaria de Estado da Mulher de Alagoas, com acesso por perfil.</p>
-            <a class="project-link" href="https://gestao.semu.al.gov.br/login" target="_blank" rel="noopener">Visitar projeto →</a>
+            <p>Plataforma para acompanhar indicadores, governança e monitoramento estratégico da Secretaria de Estado da Mulher de Alagoas.</p>
+            <a class="project-link" href="https://gestao.semu.al.gov.br/login" target="_blank" rel="noopener">Ver projeto →</a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="bar"><i></i><i></i><span>nutripro.bio/app</span></div>
+          <div class="shot phone"><img src="assets/projetos/nutripro-app.jpg" alt="Tela inicial do app NutriPRO mostrando o progresso do dia e a próxima refeição" loading="lazy" width="750" height="992"></div>
+          <div class="project-body">
+            <span class="tag">Acompanhamento · Aplicativo</span>
+            <h3>App NutriPRO</h3>
+            <p>App que organiza o acompanhamento dos pacientes num só lugar: dieta, treino, lembretes, evolução e chat com nutricionista e personal.</p>
+            <a class="project-link" href="https://nutripro.bio/app/" target="_blank" rel="noopener">Ver protótipo →</a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="bar"><i></i><i></i><span>nutripro.bio</span></div>
+          <div class="shot"><img src="assets/projetos/nutripro-site.jpg" alt="Página de vendas do NutriPRO com o nutricionista Lucas Ferreira" loading="lazy" width="800" height="506"></div>
+          <div class="project-body">
+            <span class="tag">Vendas online · Landing page</span>
+            <h3>NutriPRO — Lucas Ferreira</h3>
+            <p>Página de vendas que apresenta o serviço do nutricionista esportivo Lucas Ferreira, os planos e o app, levando o visitante até a contratação.</p>
+            <a class="project-link" href="https://nutripro.bio/?v=2" target="_blank" rel="noopener">Ver projeto →</a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="bar"><i></i><i></i><span>apelcont.com.br</span></div>
+          <div class="shot"><img src="assets/projetos/apelcont.jpg" alt="Página inicial do site da APELCONT com agenda tributária interativa" loading="lazy" width="800" height="506"></div>
+          <div class="project-body">
+            <span class="tag">Presença digital · Site</span>
+            <h3>APELCONT Contabilidade</h3>
+            <p>Site do escritório contábil com agenda tributária interativa, notícias e contato direto pelo WhatsApp, ajudando os clientes a acompanhar os prazos.</p>
+            <a class="project-link" href="https://www.apelcont.com.br/" target="_blank" rel="noopener">Ver projeto →</a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="bar"><i></i><i></i><span>zero82.com.br</span></div>
+          <div class="shot"><img src="assets/projetos/zero82.jpg" alt="Página inicial do site da Zero82 Produções com banner de artistas" loading="lazy" width="800" height="506"></div>
+          <div class="project-body">
+            <span class="tag">Presença digital · Site</span>
+            <h3>Zero82 Produções</h3>
+            <p>Site da produtora de música ao vivo para apresentar bandas e serviços e receber pedidos de contratação direto pelo WhatsApp.</p>
+            <a class="project-link" href="https://zero82.com.br/" target="_blank" rel="noopener">Ver projeto →</a>
           </div>
         </article>
 
@@ -295,37 +370,24 @@ footer{border-top:1px solid var(--line)}
     </div>
   </section>
 
-  <section id="processo">
-    <div class="wrap pad">
-      <h2 class="title reveal" style="margin-bottom:48px">Como trabalho</h2>
-      <div class="grid-steps">
-        <div class="step reveal"><div class="n">01</div><h3>Conversa</h3><p>Entendo seu negócio, seu público e o que você quer alcançar.</p></div>
-        <div class="step reveal"><div class="n">02</div><h3>Proposta</h3><p>Envio escopo, prazo e valor de forma clara, sem letras miúdas.</p></div>
-        <div class="step reveal"><div class="n">03</div><h3>Desenvolvimento</h3><p>Mostro o andamento e ajusto com base no seu retorno.</p></div>
-        <div class="step reveal"><div class="n">04</div><h3>Lançamento</h3><p>Coloco no ar e sigo dando suporte depois da entrega.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="sobre" class="alt">
+  <section id="sobre">
     <div class="wrap pad about">
-      <!-- Troque este bloco por <img src="assets/foto.jpg" alt="Helton Alves" class="avatar" style="object-fit:cover"> quando tiver sua foto -->
       <div class="avatar reveal" aria-hidden="true"><span class="accent">&lt;</span>h<span class="accent">/&gt;</span></div>
       <div class="about-text reveal">
-        <h2 class="title" style="margin-bottom:20px">Sobre mim</h2>
-        <p>Sou engenheiro de software em Maceió e estudante de Sistemas de Informação na Estácio. Trabalho com JavaScript e TypeScript criando sites, sistemas e aplicativos que resolvem problemas reais — de produtoras de eventos e escritórios de contabilidade a nutricionistas e órgãos públicos.</p>
-        <p>Meu diferencial é olhar para cada projeto também com a cabeça de segurança da informação: controle de acesso, boas práticas e cuidado com os dados do seu negócio e dos seus clientes.</p>
+        <h2 class="title" style="margin-bottom:20px">Sobre a h.dev</h2>
+        <p>A h.dev é uma consultoria de Maceió/AL que ajuda pequenas e médias empresas, profissionais e órgãos públicos a trabalhar de forma mais organizada — com processos claros, menos retrabalho e informação na mão de quem decide.</p>
+        <p>Foi fundada por Helton Alves, engenheiro de software e estudante de Sistemas de Informação, com experiência no desenvolvimento de sistemas e atuação voltada à segurança da informação. Por isso, cada solução nasce simples de usar e com cuidado com os dados da sua empresa e dos seus clientes.</p>
       </div>
     </div>
   </section>
 
-  <section id="contato">
+  <section id="contato" class="alt">
     <div class="wrap contact">
-      <h2 class="reveal">Vamos tirar seu projeto do papel?</h2>
-      <p class="lead reveal">Conte o que você precisa e eu te respondo com uma proposta clara, sem compromisso.</p>
+      <h2 class="reveal">Vamos organizar sua empresa?</h2>
+      <p class="lead reveal">Conte como sua empresa funciona hoje. Marcamos uma conversa inicial, sem compromisso, para entender onde estão os gargalos.</p>
       <div class="contact-ctas reveal">
-        <a class="btn btn-primary" href="https://wa.me/5582988523159?text=Ol%C3%A1%20Helton%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp</a>
-        <a class="btn btn-ghost" href="mailto:heltonjt4@gmail.com?subject=Or%C3%A7amento%20de%20projeto">E-mail</a>
+        <a class="btn btn-primary" href="https://wa.me/5582988523159?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20h.dev%20e%20quero%20agendar%20um%20diagn%C3%B3stico%20da%20minha%20empresa." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+        <a class="btn btn-ghost" href="mailto:heltonjt4@gmail.com?subject=Diagn%C3%B3stico%20da%20minha%20empresa">E-mail</a>
         <a class="btn btn-ghost" href="https://www.linkedin.com/in/helton-alves-rs/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
       <p class="contact-info reveal"><a href="https://wa.me/5582988523159" target="_blank" rel="noopener">(82) 98852-3159</a> · <a href="mailto:heltonjt4@gmail.com">heltonjt4@gmail.com</a></p>
@@ -336,12 +398,12 @@ footer{border-top:1px solid var(--line)}
 
 <footer>
   <div class="wrap foot">
-    <span><span class="brand-mark"><span class="accent">&lt;</span>h<span class="accent">/&gt;</span></span>© <span id="ano">2026</span> Helton Alves Ribeiro da Silva</span>
-    <span>Maceió, Alagoas · Brasil</span>
+    <span><span class="brand-mark"><span class="accent">&lt;</span>h<span class="accent">/&gt;</span></span>© <span id="ano">2026</span> h.dev · Helton Alves Ribeiro da Silva</span>
+    <span>Consultoria em processos e tecnologia · Maceió, Alagoas</span>
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/5582988523159?text=Ol%C3%A1%20Helton%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+<a class="wa-float" href="https://wa.me/5582988523159?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20h.dev%20e%20quero%20agendar%20um%20diagn%C3%B3stico%20da%20minha%20empresa." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
   <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
 </a>
 
